@@ -1,0 +1,142 @@
+    body {
+        background: linear-gradient(180deg, #e1caa5 0%, #d4cfae 100%);
+        background-attachment: fixed;
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    .bg-blob-1 {
+        position: fixed;
+        top: 10%;
+        left: -100px;
+        width: 400px;
+        height: 400px;
+        background-color: #d4cfae;
+        border-radius: 50%;
+        filter: blur(100px);
+        opacity: 0.5;
+        z-index: -1;
+    }
+    .bg-blob-2 {
+        position: fixed;
+        top: 10%;
+        left: -100px;
+        width: 500px;
+        height: 500px;
+        background-color: #75000c;
+        border-radius: 50%;
+        filter: blur(120px);
+        opacity: 0.6;
+        z-index: -1;
+    }
+    .custom-navbar {
+    /* အဖြူရောင်ကို ဖောက်ထွင်းမြင်ရအောင် opacity နည်းနည်းပဲ ထည့်ထားတာပါ */
+    background-color: rgba(255, 255, 255, 0.25) !important; 
+    
+    /* 🌟 ဒါက မှန်မှုန်ကြည်ကြည်လေး ဖြစ်သွားစေမယ့် အဓိက ကုဒ်ပါ */
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important; /* Safari Browser အတွက်ပါ */
+    
+    /* အောက်နားလေးကို လိုင်းအဝါနု/အညိုနုလေး ခပ်ပါးပါး ကာချင်ရင် (မလိုရင် ဖြုတ်လို့ရပါတယ်) */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+    
+    /* Navbar ကို အပေါ်မှာ ကပ်နေအောင် စီစဉ်ခြင်း */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    }
+
+    /* Navbar ထဲက စာလုံးအရောင်တွေကိုပါ Pinterest စတိုင် အညိုရောင် ပြောင်းချင်ရင် */
+    .custom-navbar .nav-link, .custom-navbar .navbar-brand {
+        color: #622021 !important;
+        font-weight: 600;
+    }
+    .hero-cake-img:hover {
+    transform: scale(1.03);
+    }
+    .btn-find-store {
+        background-color: transparent;
+        border: 2px solid #733723;
+        color: #75000c;
+        font-weight: 600;
+        padding: 11px 28px;
+        border-radius: 50px;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+    }
+
+    .btn-find-store:hover {
+        background-color: #4a3627;
+        color: #ffffff;
+        transform: translateY(-2px);
+    }
+    /* Navbar အောက်မှာ စာတွေ ကွယ်မသွားအောင် အောက်ကို နည်းနည်း တွန်းချတာပါ */
+.hero-section {
+    margin-top: 100px;
+    padding: 20px 0;
+}
+
+/* ခေါင်းစဉ်ကြီး စာသားအလှဆင်ခြင်း */
+.title {
+    color: #4a3627;
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-family: "Playfair Display", serif;
+}
+
+/* စာသားအသေး အလှဆင်ခြင်း */
+.subtitle {
+    color: #622021;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.brand-name {
+    color: #622021;
+}
+
+/* ကိတ်မုန့်ပုံလေးကို နဂိုကတည်းက ဖြည်းဖြည်းချင်း တုန်ခါမှု ထိန်းထားဖို့ပါ */
+.hero-cake-img {
+    max-height: 450px;
+    transition: transform 0.3s ease;
+}
+@media (max-width: 768px) {
+    /* သုံးချောင်းခလုတ်နှိပ်ပြီး ပွင့်လာတဲ့အခါ Menu စာသားတွေကို Center ချပြီး Space ခြားပေးခြင်း */
+    .navbar-collapse {
+        background-color: rgba(255, 255, 255, 0.9); /* ဖုန်းပေါ်မှာ စာဖတ်ရရှင်းအောင် background နည်းနည်းထည့်ထားပါတယ် */
+        border-radius: 15px;
+        padding: 15px;
+        margin-top: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    .navbar-nav .nav-link {
+        justify-content: center !important;
+        padding: 8px 0;
+    }
+
+    /* Hero Section အတွက် Space အချိုးအစား ညှိခြင်း */
+    .hero-section {
+        margin-top: 100px; /* Navbar က သုံးချောင်းပုံစံဖြစ်သွားလို့ အမြင့်ပြန်လျော့သွားလို့ပါ */
+    }
+
+    .title {
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .hero-cake-img {
+        max-height: 300px;
+        margin-bottom: 20px;
+    }
+}

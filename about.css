@@ -1,0 +1,132 @@
+
+        body {
+        background: linear-gradient(180deg, #e1caa5 0%, #d4cfae 100%);
+        background-attachment: fixed;
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    /* 🌟 Bestseller စတိုင် Heading Font Class */
+    .font-playfair {
+        font-family: 'Playfair Display', serif;
+    }
+    .bg-blob-1 {
+        position: fixed;
+        top: 20%;
+        left: 350px;
+        width: 400px;
+        height: 400px;
+        background-color: #d4cfae;
+        border-radius: 10%;
+        filter: blur(100px);
+        opacity: 0.3;
+        z-index: -1;
+    }
+    .bg-blob-2 {
+        position: fixed;
+        top: 20%;
+        left: 350px;
+        width: 500px;
+        height: 500px;
+        background-color: #75000c;
+        border-radius: 10%;
+        filter: blur(120px);
+        opacity: 0.3;
+        z-index: -1;
+    }
+    .custom-navbar {
+    /* အဖြူရောင်ကို ဖောက်ထွင်းမြင်ရအောင် opacity နည်းနည်းပဲ ထည့်ထားတာပါ */
+    background-color: rgba(255, 255, 255, 0.25) !important; 
+    
+    /* 🌟 ဒါက မှန်မှုန်ကြည်ကြည်လေး ဖြစ်သွားစေမယ့် အဓိက ကုဒ်ပါ */
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important; /* Safari Browser အတွက်ပါ */
+    
+    /* အောက်နားလေးကို လိုင်းအဝါနု/အညိုနုလေး ခပ်ပါးပါး ကာချင်ရင် (မလိုရင် ဖြုတ်လို့ရပါတယ်) */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+    
+    /* Navbar ကို အပေါ်မှာ ကပ်နေအောင် စီစဉ်ခြင်း */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    }
+
+    /* Navbar ထဲက စာလုံးအရောင်တွေကိုပါ Pinterest စတိုင် အညိုရောင် ပြောင်းချင်ရင် */
+    .custom-navbar .nav-link, .custom-navbar .navbar-brand {
+        color: #622021 !important;
+        font-weight: 600;
+    }
+    
+    .about-card {
+        background: rgba(255, 230, 183, 0.6);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 30px;
+        box-shadow: 0 10px 30px rgba(74, 54, 39, 0.05);
+    }
+    .disclaimer-box {
+        background-color: #faebbc;
+        border-left: 4px solid #622021;
+        border-radius: 0 15px 15px 0;
+    }
+    .footer-icon {
+        color: #4a3627;
+        font-size: 1.4rem;
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+    .footer-icon:hover {
+        color: #b08068;
+        transform: translateY(-3px);
+    }
+    .btn-custom-brown {
+        background-color: #4a3627; color: #ffffff; border-radius: 50px;
+        padding: 10px 25px; font-weight: 600; border: none; transition: all 0.3s ease;
+    }
+    .btn-custom-brown:hover { background-color: #6e5848; color: white; }
+
+    @media screen and (max-width: 768px) {
+        .navbar-collapse {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .navbar-nav {
+            text-align: center;
+        }
+        .navbar-nav .nav-link {
+            justify-content: center !important;
+            padding: 8px 0;
+        }
+        .about-card {
+            padding: 2rem 1.5rem !important;
+            border-radius: 20px;
+        }
+        .about-card img[alt="CakeUniverse Logo"] {
+            width: 140px !important;
+            height: 140px !important;
+        }
+        .about-card h2 {
+            font-size: 2rem !important;
+        }
+        .about-card .fs-5 {
+            font-size: 1rem !important;
+            line-height: 1.6;
+        }
+        .about-card .row.text-center.mt-5 .col-md-4 {
+            border-bottom: 1px dashed rgba(74, 54, 39, 0.15);
+            padding-bottom: 15px;
+        }
+        .about-card .row.text-center.mt-5 .col-md-4:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        footer .text-md-start, 
+        footer .text-md-end {
+            text-align: center !important;
+        }
+        footer .d-flex {
+            justify-content: center !important;
+        }
+    }

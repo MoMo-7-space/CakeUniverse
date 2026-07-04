@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CakeUniverse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <div class="bg-blob-1"></div>
+    <div class="bg-blob-2"></div>
+   <nav class="navbar navbar-expand-md custom-navbar">
+  <div class="container-fluid">
+    <!-- ဆိုင် Logo နှင့် နာမည် -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="photo/Red Pink Playful Cake Slice Logo.png" alt="Logo" width="35" height="35" style="border-radius: 50%;">
+      <strong>CakeUniverse</strong>
+    </a>
+
+    <!-- 🌟 ညာဘက်ဘေးက သုံးချောင်းလိုင်း (Hamburger Button) -->
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu Links များ -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-md-center gap-2 mt-3 mt-md-0">
+        <li class="nav-item">
+          <a class="nav-link active d-inline-flex align-items-center gap-1" href="index.html">
+            <i class="bi bi-house-door" style="font-size: 1.1rem;"></i> Home
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link d-inline-flex align-items-center gap-1" href="menu.html">
+            <i class="bi bi-menu-up" style="font-size: 1.1rem;"></i> Menu
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link d-inline-flex align-items-center gap-1" href="bestseller.html">
+            <i class="bi bi-cake" style="font-size: 1.1rem;"></i> Best Seller
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link d-inline-flex align-items-center gap-1" href="about.html">
+            <i class="bi bi-file-earmark-person" style="font-size: 1.1rem;"></i> About Us
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <div class="container" style="margin-top: 130px; margin-bottom: 40px;">
+        <div class="text-center">
+            <h2 class="fw-bold mb-2" style="color: #4a3627; font-family: 'Playfair Display', serif; font-size: 2.8rem;">Our Delicious Menu</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px; font-size: 1.05rem; color: #771011;">
+                Freshly baked with love! Choose from our wide variety of premium cakes categorized perfectly for your special celebrations.</p>
+        </div>
+        
+        <div class="d-flex justify-content-center gap-2 mt-4 flex-wrap">
+            <a href="#celebrationone-section" class="btn btn-outline-brown btn-sm px-3">Celebration One Step Cakes</a>
+            <a href="#celebrationtwo-section" class="btn btn-outline-brown btn-sm px-3">Celebration Two Step Cakes</a>
+            <a href="#bento-section" class="btn btn-outline-brown btn-sm px-3">Mini & Bento Cakes</a>
+            <a href="#mini-section" class="btn btn-outline-brown btn-sm px-3">Daily Treats </a>
+        </div>
+    </div>
+
+    <div class="container mb-5">
+        
+        <div id="celebrationone-section" class="mb-5 pt-4">
+            <h4 class="fw-bold mb-4" style="color: #4a3627; font-family: 'Playfair Display', serif; border-bottom: 2px solid #e8ded4; padding-bottom: 8px;">
+                <i class="bi bi-gift-fill me-2"></i>Celebration One Step Cakes
+            </h4>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Elegant Ribbon Cascade Cake" 
+                         data-price="85,000 MMK" 
+                         data-img="photo/c1.jpg" 
+                         data-desc="Beautifully adorned with flowing satin ribbons and delicate piped details.">
+                        <div class="card-img-container">
+                            <img src="photo/c1.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Elegant Ribbon Cascade Cake</h5>
+                            <p class="cake-price mb-0">85,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Vintage Ruffle Romance Cake" 
+                         data-price="85,000 MMK" 
+                         data-img="photo/c2.jpg" 
+                         data-desc="Classic lambeth-style piping with intricate ruffles and nostalgic charm.">
+                        <div class="card-img-container">
+                            <img src="photo/c2.jpg" alt="Birthday Crown Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Vintage Ruffle Romance Cake</h5>
+                            <p class="cake-price mb-0">85,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Celestial Starry Night Cake" 
+                         data-price="85,000 MMK" 
+                         data-img="photo/c3.jpg" 
+                         data-desc="A dreamy deep-toned canvas decorated with shimmering gold dust and hand-painted stars.">
+                        <div class="card-img-container">
+                            <img src="photo/c3.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Celestial Starry Night Cake</h5>
+                            <p class="cake-price mb-0">85,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Butterfly Meadow Cake" 
+                         data-price="80,000 MMK" 
+                         data-img="photo/c4.jpg" 
+                         data-desc="Features delicate, life-like edible butterflies resting upon a soft pastel cloud of intricate piping.">
+                        <div class="card-img-container">
+                            <img src="photo/c4.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Butterfly Meadow Cake</h5>
+                            <p class="cake-price mb-0">80,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Royal Golden Tiara Cake" 
+                         data-price="80,000 MMK" 
+                         data-img="photo/c19.jpg" 
+                         data-desc="Fit for royalty! Topped with a stunning, intricate golden princess tiara and bordered with gleaming sugar pearls.">
+                        <div class="card-img-container">
+                            <img src="photo/c19.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Royal Golden Tiara Cake</h5>
+                            <p class="cake-price mb-0">80,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Minimalist Line Art Cake" 
+                         data-price="80,000 MMK" 
+                         data-img="photo/c18.jpg" 
+                         data-desc="A modern, sleek aesthetic design featuring clean line art illustrations and contemporary typography. ">
+                        <div class="card-img-container">
+                            <img src="photo/c18.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Minimalist Line Art Cake</h5>
+                            <p class="cake-price mb-0">80,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title=" Whimsical Pastel Party Cake" 
+                         data-price="75,000 MMK" 
+                         data-img="photo/c7.jpg" 
+                         data-desc=" A joyful explosion of soft pastel hues, playful confetti sprinkles, and cheerful piping.">
+                        <div class="card-img-container">
+                            <img src="photo/c7.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2"> Whimsical Pastel Party Cake</h5>
+                            <p class="cake-price mb-0">75,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Forever Love Heart Cake" 
+                         data-price="75,000 MMK" 
+                         data-img="photo/c8.jpg" 
+                         data-desc="A beautifully sculpted heart-shaped cake featuring delicate borders and elegant custom lettering. ">
+                        <div class="card-img-container">
+                            <img src="photo/c8.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Forever Love Heart Cake</h5>
+                            <p class="cake-price mb-0">75,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Blooming Floral Crest Cake" 
+                         data-price="75,000 MMK" 
+                         data-img="photo/c17.jpg" 
+                         data-desc="Surrounded by a gorgeous wreath of hand-piped spring blossoms and lush green foliage.">
+                        <div class="card-img-container">
+                            <img src="photo/c17.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Blooming Floral Crest Cake</h5>
+                            <p class="cake-price mb-0">75,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title=" Sparkle & Glow Glitter Cake" 
+                         data-price="70,000 MMK" 
+                         data-img="photo/c20.jpg" 
+                         data-desc="Coated in a dazzling layer of non-toxic edible glitter that catches the light beautifully from every angle.">
+                        <div class="card-img-container">
+                            <img src="photo/c20.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2"> Sparkle & Glow Glitter Cake</h5>
+                            <p class="cake-price mb-0">70,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Cozy Teddy Picnic Cake" 
+                         data-price="70,000 MMK" 
+                         data-img="photo/c11.jpg" 
+                         data-desc="Features an adorable, hand-crafted 3D teddy bear figure sitting amidst cute tiny piped details.">
+                        <div class="card-img-container">
+                            <img src="photo/c11.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Cozy Teddy Picnic Cake</h5>
+                            <p class="cake-price mb-0">70,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Modern Brushstroke Cake" 
+                         data-price="70,000 MMK" 
+                         data-img="photo/c12.jpg" 
+                         data-desc=" Decorated with artistic, bold palette-knife brushstrokes and subtle gold leaf accents.">
+                        <div class="card-img-container">
+                            <img src="photo/c12.jpg" alt="Luxury Wedding Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Modern Brushstroke Cake</h5>
+                            <p class="cake-price mb-0">70,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                
+        </div>
+
+        <div id="celebrationtwo-section" class="mb-5 pt-4">
+            <h4 class="fw-bold mb-4" style="color: #4a3627; font-family: 'Playfair Display', serif; border-bottom: 2px solid #e8ded4; padding-bottom: 8px;">
+                <i class="bi bi-gift-fill me-2"></i>Celebration Two Step Cakes
+            </h4>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Grand Imperial Tiered Cake" 
+                         data-price="150,000 MMK" 
+                         data-img="photo/cc1.jpg" 
+                         data-desc="A majestic two-tier masterpiece featuring structured pillars and sophisticated textures.">
+                        <div class="card-img-container">
+                            <img src="photo/cc1.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Grand Imperial Tiered Cake</h5>
+                            <p class="cake-price mb-0">150,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Victorian Chandelier Cake" 
+                         data-price="180,000 MMK" 
+                         data-img="photo/cc2.jpg" 
+                         data-desc=" Intricate, cascading Lambeth-style ruffles that mimic a vintage crystal chandelier. ">
+                        <div class="card-img-container">
+                            <img src="photo/cc2.jpg" alt="Chocolate Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Victorian Chandelier Cake</h5>
+                            <p class="cake-price mb-0">180,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title=" Midnight Galaxy Cake" 
+                         data-price="150,000 MMK" 
+                         data-img="photo/cc3.jpg" 
+                         data-desc="A dramatic two-tier dark canvas adorned with swirling nebula colors and genuine gold leaf accents.">
+                        <div class="card-img-container">
+                            <img src="photo/cc3.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2"> Midnight Galaxy Cake</h5>
+                            <p class="cake-price mb-0">150,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Fairy-Tale Castle Cake" 
+                         data-price="155,000 MMK" 
+                         data-img="photo/cc4.jpg" 
+                         data-desc="Features whimsical hand-piped pastel towers, climbing ivy, and sparkling sugar crystals. ">
+                        <div class="card-img-container">
+                            <img src="photo/cc4.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Fairy-Tale Castle Cake</h5>
+                            <p class="cake-price mb-0">155,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Regal Pearl Double Cake" 
+                         data-price="145,000 MMK" 
+                         data-img="photo/cc5.jpg" 
+                         data-desc="A breathtaking two-tier cake topped with a shimmering princess crown and wrapped in delicate sugar pearls. ">
+                        <div class="card-img-container">
+                            <img src="photo/cc5.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Regal Pearl Double Cake</h5>
+                            <p class="cake-price mb-0">145,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Geometric Marble Cake" 
+                         data-price="155,000 MMK" 
+                         data-img="photo/cc6.jpg" 
+                         data-desc="Features a sleek marble-textured base with modern geometric lines and metallic accents.">
+                        <div class="card-img-container">
+                            <img src="photo/cc6.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Geometric Marble Cake</h5>
+                            <p class="cake-price mb-0">155,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title=" Cascading Garden Cake" 
+                         data-price="150,000 MMK" 
+                         data-img="photo/cc7.jpg" 
+                         data-desc=" A stunning waterfall of hand-piped sugar flowers flowing beautifully from the top to the bottom tier.">
+                        <div class="card-img-container">
+                            <img src="photo/cc7.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2"> Cascading Garden Cake</h5>
+                            <p class="cake-price mb-0">150,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Endless Romance Ribbon Cake" 
+                         data-price="150,000 MMK" 
+                         data-img="photo/cc8.jpg" 
+                         data-desc=" Decorated with elegant, overlapping satin ribbons and romantic hand-crafted rosettes.">
+                        <div class="card-img-container">
+                            <img src="photo/cc8.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Endless Romance Ribbon Cake</h5>
+                            <p class="cake-price mb-0">150,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title=" Whimsical Carousel Party Cake" 
+                         data-price="145,000 MMK" 
+                         data-img="photo/cc9.jpg" 
+                         data-desc=" An adorable baby-toned two-tier creation mimicking a joyful, nostalgic amusement park carousel.">
+                        <div class="card-img-container">
+                            <img src="photo/cc9.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2"> Whimsical Carousel Party Cake</h5>
+                            <p class="cake-price mb-0">145,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Shimmering Glamour Cake" 
+                         data-price="145,000 MMK" 
+                         data-img="photo/cc10.jpg" 
+                         data-desc=" A bold, glamorous design coated in metallic gold dust, edible sequins, and star-studded motifs. ">
+                        <div class="card-img-container">
+                            <img src="photo/cc10.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Shimmering Glamour Cake</h5>
+                            <p class="cake-price mb-0">145,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Botanical Crest Cake" 
+                         data-price="125,000 MMK" 
+                         data-img="photo/cc11.jpg" 
+                         data-desc="A clean white two-tier canvas accented with hand-piped eucalyptus leaves and rustic gold borders.">
+                        <div class="card-img-container">
+                            <img src="photo/cc11.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Botanical Crest Cake</h5>
+                            <p class="cake-price mb-0">125,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Abstract Palette Art Masterpiece" 
+                         data-price="125,000 MMK" 
+                         data-img="photo/cc12.jpg" 
+                         data-desc="A dramatic double-tier cake showcasing creative palette-knife art and bold metallic brushstrokes.">
+                        <div class="card-img-container">
+                            <img src="photo/cc12.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Abstract Palette Art Masterpiece</h5>
+                            <p class="cake-price mb-0">125,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="bento-section" class="mb-5 pt-4">
+            <h4 class="fw-bold mb-4" style="color: #4a3627; font-family: 'Playfair Display', serif; border-bottom: 2px solid #e8ded4; padding-bottom: 8px;">
+                <i class="bi bi-cake2-fill me-2"></i>Mini & Bento Cakes
+            </h4>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Minimalist Message Bento" 
+                         data-price="25,000 MMK" 
+                         data-img="photo/b19.jpg" 
+                         data-desc="Classic Korean-style bento with a neat pastel base and elegant hand-written custom text.">
+                        <div class="card-img-container">
+                            <img src="photo/b19.jpg" alt="Strawberry Bento Cake" >
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Minimalist Message Bento</h5>
+                            <p class="cake-price mb-0">25,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Chocolate Bento Cake" 
+                         data-price="18,000 MMK" 
+                         data-img="photo/b2.jpg" 
+                         data-desc="Rich Belgian chocolate fudge layers topped with premium chocolate ganache and cute custom lettering.">
+                        <div class="card-img-container">
+                            <img src="photo/b2.jpg" alt="Chocolate Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Chocolate Bento Cake</h5>
+                            <p class="cake-price mb-0">18,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Strawberry Bento Cake" 
+                         data-price="15,000 MMK" 
+                         data-img="photo/b3.jpg" 
+                         data-desc="A cute mini-sized Korean style bento cake filled with fresh strawberries and light vanilla cream. Perfect for self-celebration or gifting!">
+                        <div class="card-img-container">
+                            <img src="photo/b3.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Strawberry Bento Cake</h5>
+                            <p class="cake-price mb-0">15,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Ruffle Pearl Bento" 
+                         data-price="25,000 MMK" 
+                         data-img="photo/b4.jpg" 
+                         data-desc="A tiny vintage dream featuring delicate piped ruffles and shiny edible sugar pearls.">
+                        <div class="card-img-container">
+                            <img src="photo/b4.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Ruffle Pearl Bento</h5>
+                            <p class="cake-price mb-0">25,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Teddy Bear Bento" 
+                         data-price="20,000 MMK" 
+                         data-img="photo/b5.jpg" 
+                         data-desc="Features an adorable, hand-piped 3D chubby teddy bear sleeping on a cloud of cream.">
+                        <div class="card-img-container">
+                            <img src="photo/b5.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Teddy Bear Bento</h5>
+                            <p class="cake-price mb-0">20,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Wish Starry Bento" 
+                         data-price="35,000 MMK" 
+                         data-img="photo/b6.jpg" 
+                         data-desc="A deep midnight-blue canvas decorated with tiny shimmering stars and a crescent moon.">
+                        <div class="card-img-container">
+                            <img src="photo/b6.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Wish Starry Bento</h5>
+                            <p class="cake-price mb-0">35,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Daisy Garden Bento" 
+                         data-price="35,000 MMK" 
+                         data-img="photo/b7.jpg" 
+                         data-desc="Adorned with cute, vibrant hand-piped daisy flowers that bring instant cheerful vibes.">
+                        <div class="card-img-container">
+                            <img src="photo/b7.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Daisy Garden Bento</h5>
+                            <p class="cake-price mb-0">35,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Blush Heart Bento" 
+                         data-price="25,000 MMK" 
+                         data-img="photo/b18.jpg" 
+                         data-desc="An adorable heart-shaped bento cake topped with delicate borders and a sweet minimalist touch.">
+                        <div class="card-img-container">
+                            <img src="photo/b18.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Blush Heart Bento</h5>
+                            <p class="cake-price mb-0">25,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Confetti Party Bento" 
+                         data-price="30,000 MMK" 
+                         data-img="photo/b9.jpg" 
+                         data-desc="Sparks joy with a shower of colorful rainbow sprinkles and festive star motifs. ">
+                        <div class="card-img-container">
+                            <img src="photo/b9.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Confetti Party Bento</h5>
+                            <p class="cake-price mb-0">30,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Aesthetic Brushstroke Bento" 
+                         data-price="40,000 MMK" 
+                         data-img="photo/b15.jpg" 
+                         data-desc="Showcases artistic palette-knife brushstrokes with a touch of luxury gold leaf.">
+                        <div class="card-img-container">
+                            <img src="photo/b15.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Aesthetic Brushstroke Bento</h5>
+                            <p class="cake-price mb-0">40,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Butterfly Dream Bento" 
+                         data-price="35,000 MMK" 
+                         data-img="photo/b11.jpg" 
+                         data-desc="Features delicate, ethereal edible butterflies resting on a soft, dreamy cloud base!">
+                        <div class="card-img-container">
+                            <img src="photo/b11.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Butterfly Dream Bento</h5>
+                            <p class="cake-price mb-0">35,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Aesthetic Ribbon Bento" 
+                         data-price="25,000 MMK" 
+                         data-img="photo/b12.jpg" 
+                         data-desc="Embellished with dainty, hand-tied mini satin ribbons for the ultimate coquette look.">
+                        <div class="card-img-container">
+                            <img src="photo/b12.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Aesthetic Ribbon Bento</h5>
+                            <p class="cake-price mb-0">25,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="mini-section" class="mb-5 pt-4">
+            <h4 class="fw-bold mb-4" style="color: #4a3627; font-family: 'Playfair Display', serif; border-bottom: 2px solid #e8ded4; padding-bottom: 8px;">
+                <i class="bi bi-cake2-fill me-2"></i>Daily Treats
+            </h4>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Cloud Swirl Cupcake" 
+                         data-price="15,000 MMK" 
+                         data-img="photo/d1.jpg" 
+                         data-desc="Topped with a dreamy, multi-colored pastel cream swirl that looks like a fluffy rainbow cloud.">
+                        <div class="card-img-container">
+                            <img src="photo/d1.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Cloud Swirl Cupcake</h5>
+                            <p class="cake-price mb-0">15,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Rosette Pearl Cupcake" 
+                         data-price="18,000 MMK" 
+                         data-img="photo/d2.jpg" 
+                         data-desc=" Features an elegant, hand-piped vintage rosebud adorned with delicate sugar pearls.">
+                        <div class="card-img-container">
+                            <img src="photo/d2.jpg" alt="Chocolate Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Rosette Pearl Cupcake</h5>
+                            <p class="cake-price mb-0">18,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Mini Ribbon Cupcake" 
+                         data-price="25,000 MMK" 
+                         data-img="photo/d7.jpg" 
+                         data-desc="Decorated with a dainty, hand-tied satin ribbon for the ultimate aesthetic Pinterest look.">
+                        <div class="card-img-container">
+                            <img src="photo/d7.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Mini Ribbon Cupcake</h5>
+                            <p class="cake-price mb-0">25,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Leaf Luxury Slice" 
+                         data-price="20,000 MMK" 
+                         data-img="photo/d4.jpg" 
+                         data-desc="A sleek, sharp cake slice accented with premium gold leaf and a touch of metallic shimmer.">
+                        <div class="card-img-container">
+                            <img src="photo/d4.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Leaf Luxury Slice</h5>
+                            <p class="cake-price mb-0">20,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Daisy Meadow Cupcake" 
+                         data-price="15,000 MMK" 
+                         data-img="photo/d5.jpg" 
+                         data-desc="Adorned with tiny, cheerful hand-piped daisy flowers that bring a touch of spring to your table.">
+                        <div class="card-img-container">
+                            <img src="photo/d5.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Daisy Meadow Cupcake</h5>
+                            <p class="cake-price mb-0">15,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Confetti Party Slice" 
+                         data-price="18,000 MMK" 
+                         data-img="photo/d6.jpg" 
+                         data-desc="A festive slice bursting with colorful sprinkles and a playful, celebratory atmosphere.">
+                        <div class="card-img-container">
+                            <img src="photo/d6.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Confetti Party Slice</h5>
+                            <p class="cake-price mb-0">18,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Butterfly Cupcake" 
+                         data-price="25,000 MMK" 
+                         data-img="photo/d11.jpg" 
+                         data-desc=" Features a delicate, life-like edible butterfly resting gracefully upon a cloud of soft cream.">
+                        <div class="card-img-container">
+                            <img src="photo/d11.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Butterfly Cupcake</h5>
+                            <p class="cake-price mb-0">25,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Crown Princess Cupcake" 
+                         data-price="15,000 MMK" 
+                         data-img="photo/d12.jpg" 
+                         data-desc="Shiny Crown Princess Cupcake
+​data-desc: Topped with a miniature glittery crown topper, making it perfect for the birthday VIPs. ">
+                        <div class="card-img-container">
+                            <img src="photo/d12.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Crown Princess Cupcake</h5>
+                            <p class="cake-price mb-0">15,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Aesthetic Lettering Slice" 
+                         data-price="18,000 MMK" 
+                         data-img="photo/d13.jpg" 
+                         data-desc="A clean-cut cake slice featuring neat Korean-style minimalist borders and custom lettering.">
+                        <div class="card-img-container">
+                            <img src="photo/d13.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Aesthetic Lettering Slice</h5>
+                            <p class="cake-price mb-0">18,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Picnic Mini Cupcake" 
+                         data-price="15,000 MMK" 
+                         data-img="photo/d14.jpg" 
+                         data-desc="Showcases an incredibly cute, hand-piped 3D teddy bear face that turns any day into a picnic.">
+                        <div class="card-img-container">
+                            <img src="photo/d14.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Picnic Mini Cupcake</h5>
+                            <p class="cake-price mb-0">15,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Eucalyptus Slice" 
+                         data-price="20,000 MMK" 
+                         data-img="photo/d15.jpg" 
+                         data-desc="A beautiful, modern slice accented with hand-piped green foliage for a fresh, rustic aesthetic.">
+                        <div class="card-img-container">
+                            <img src="photo/d15.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Eucalyptus Slice</h5>
+                            <p class="cake-price mb-0">20,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card menu-card" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                         data-title="Glow Glitter Cupcake" 
+                         data-price="25,000 MMK" 
+                         data-img="photo/d16.jpg" 
+                         data-desc=" Coated in dazzling edible glitter that shimmers beautifully under any party light.">
+                        <div class="card-img-container">
+                            <img src="photo/d16.jpg" alt="Strawberry Bento Cake">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h5 class="cake-title mb-2">Glow Glitter Cupcake</h5>
+                            <p class="cake-price mb-0">25,000 MMK</p>
+                            <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="cakeDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold modal-title-font"><i class="bi bi-info-circle me-2"></i>Cake Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center p-4">
+                    <img id="modalCakeImg" src="" class="img-fluid rounded-4 mb-3" style="max-height: 200px; width: 100%; object-fit: cover;" alt="">
+                    <h4 id="modalCakeTitle" class="fw-bold mb-2 modal-title-font"></h4>
+                    <p id="modalCakeDesc" class="text-muted"></p>
+                    <h5 class="fw-bold" style="color: #6e5848;">Custom sizes available!</h5>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn btn-outline-brown" data-bs-dismiss="modal">Close</button>
+                    <button type="button" id="modalOrderBtn" class="btn btn-custom-brown" data-bs-toggle="modal" data-bs-target="#orderFormModal" data-bs-dismiss="modal"><i class="bi bi-bag-plus me-1"></i> Order Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="orderFormModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold modal-title-font"><i class="bi bi-cart-check-fill me-2"></i>Place Your Order (<span id="formCakeTitleDisplay" class="text-primary"></span>)</h5>
+                    <button type="button" class="btn-close" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" aria-label="Back"></button>
+                </div>
+                <!-- Form Tag မှာ id="cakeOrderForm" ထည့်ပေးရန် -->
+<form id="cakeOrderForm" action="https://formspree.io/f/mpqgpdpg" method="POST">
+                    
+                    <input type="hidden" id="hiddenCakeName" name="Ordered_Cake_Name" value="">
+                    <input type="hidden" id="hiddenCakeImage" name="Cake_Image_Link" value="">
+
+                    <div class="modal-body p-4">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <h6 class="fw-bold mb-3" style="color: #6e5848;"><i class="bi bi-person-fill me-1"></i> Contact Information</h6>
+                                <div class="mb-3">
+                                    <label class="form-label">Name</label>
+                                    <input type="text" name="Customer Name" class="form-control rounded-3" placeholder="Enter your name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Contact Number</label>
+                                    <input type="tel" name="Phone Number" class="form-control rounded-3" placeholder="09xxxxxxxxx" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Delivery Address</label>
+                                    <textarea name="Address" class="form-control rounded-3" rows="4" placeholder="Street, Township, City" required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <h6 class="fw-bold mb-3" style="color: #6e5848;"><i class="bi bi-cake2-fill me-1"></i> Cake Customization</h6>
+                                <div class="mb-3">
+                                    <label class="form-label">Cake Flavor</label>
+                                    <select name="Cake Flavor" class="form-select rounded-3">
+                                        <option>Vanilla Strawberry</option>
+                                        <option>Chocolate Fudge</option>
+                                        <option>Red Velvet</option>
+                                        <option>Matcha Tiramisu</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">Cake Size</label>
+                                    <select name="Cake Size" class="form-select rounded-3">
+                                        <option>Mini Bento - 4 inches (1-2 persons)</option>
+                                        <option>Small - 6 inches (2-4 persons)</option>
+                                        <option>Medium - 8 inches (4-6 persons)</option>
+                                        <option>Large - 10 inches (6-10 persons)</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Text on Cake</label>
+                                    <input type="text" name="Text on Cake" class="form-control rounded-3" placeholder="e.g., Happy Birthday!">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Delivery Date & Time</label>
+                                    <input type="datetime-local" name="Delivery Date Time" class="form-control rounded-3" required>
+                                </div>
+                            </div>
+
+                            <div class="col-12 mt-2">
+                                <div class="mb-3">
+                                    <label class="form-label">Special Notes / Remarks</label>
+                                    <textarea name="Special Notes" class="form-control rounded-3" rows="2" placeholder="Write any special requests here..."></textarea>
+                                </div>
+                            </div>
+
+                            <div class="col-12 mt-2">
+                                <div class="card p-3 border-0 rounded-3" style="background-color: #fdf8f5; border: 1px dashed #b08068 !important;">
+                                    <h6 class="fw-bold mb-2" style="color: #6e5848;"><i class="bi bi-wallet2 me-1"></i> Payment Method</h6>
+                                    <p class="text-muted small mb-3">You can use these K-Pay Numbers!</p>
+                                    
+                                    <div class="row align-items-center mb-3">
+                                        <div class="col-sm-7">
+                                            <div class="mb-2"><strong>KPay:</strong> 09-12345-6789 (Mo Mo)</div>
+                                            
+                                        </div>
+                                        <div class="col-sm-5 text-center mt-2 mt-sm-0">
+                                            <img src="photo/photo_6217328807711018991_y.jpg" alt="KPay QR" class="img-fluid rounded-2" style="max-height: 85px; border: 1px solid #ddd;">
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-md-6 mb-2">
+                                            <label class="form-label small text-muted">Paid Account Name</label>
+                                            <input type="text" name="Payment_Account_Name" class="form-control form-control-sm rounded-3" placeholder="eg - Mo Mo">
+                                        </div>
+                                        <div class="col-md-6 mb-2">
+                                            <label class="form-label small text-muted">Last 6 Digits</label>
+                                            <input type="text" name="Payment_Last_6_Digits" class="form-control form-control-sm rounded-3" placeholder="eg - 123456">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-brown" data-bs-toggle="modal" data-bs-target="#cakeDetailModal">Back</button>
+                        <button type="submit" class="btn btn-custom-brown"><i class="bi bi-check-circle-fill me-1"></i> Confirm Order</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>     
+    <!-- 🎉 အော်ဒါမှာယူမှု အောင်မြင်ကြောင်း ပြသမည့် ပေါ့အပ် (SUCCESS MODAL) -->
+<div class="modal fade" id="successOrderModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center p-4" style="border-radius: 25px; background-color: #FFFDF9;">
+            <div class="modal-body">
+                <!-- အောင်မြင်မှု အိုင်ကွန်လှလှလေး -->
+                <div class="mb-3">
+                    <i class="bi bi-check-circle-fill" style="font-size: 4rem; color: #b08068;"></i>
+                </div>
+                <h3 class="fw-bold modal-title-font mb-2" style="color: #4a3627;">Thank You!</h3>
+                <p class="text-muted">SUCCESS!</p>
+                
+                <button type="button" class="btn btn-custom-brown mt-3 w-100" data-bs-dismiss="modal">အိုကေ</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+ <script src="menu.js"></script>
+    
+</body>
+</html>

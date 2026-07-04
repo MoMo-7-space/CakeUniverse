@@ -1,0 +1,132 @@
+body {
+        background: linear-gradient(180deg, #e1caa5 0%, #d4cfae 100%);
+        background-attachment: fixed;
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    .bg-blob-1 {
+        position: fixed;
+        top: 20%;
+        left: 350px;
+        width: 400px;
+        height: 400px;
+        background-color: #d4cfae;
+        border-radius: 10%;
+        filter: blur(100px);
+        opacity: 0.3;
+        z-index: -1;
+    }
+    .bg-blob-2 {
+        position: fixed;
+        top: 20%;
+        left: 350px;
+        width: 500px;
+        height: 500px;
+        background-color: #75000c;
+        border-radius: 10%;
+        filter: blur(120px);
+        opacity: 0.3;
+        z-index: -1;
+    }
+    .custom-navbar {
+    /* အဖြူရောင်ကို ဖောက်ထွင်းမြင်ရအောင် opacity နည်းနည်းပဲ ထည့်ထားတာပါ */
+    background-color: rgba(255, 255, 255, 0.25) !important; 
+    
+    /* 🌟 ဒါက မှန်မှုန်ကြည်ကြည်လေး ဖြစ်သွားစေမယ့် အဓိက ကုဒ်ပါ */
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important; /* Safari Browser အတွက်ပါ */
+    
+    /* အောက်နားလေးကို လိုင်းအဝါနု/အညိုနုလေး ခပ်ပါးပါး ကာချင်ရင် (မလိုရင် ဖြုတ်လို့ရပါတယ်) */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+    
+    /* Navbar ကို အပေါ်မှာ ကပ်နေအောင် စီစဉ်ခြင်း */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    }
+
+    /* Navbar ထဲက စာလုံးအရောင်တွေကိုပါ Pinterest စတိုင် အညိုရောင် ပြောင်းချင်ရင် */
+    .custom-navbar .nav-link, .custom-navbar .navbar-brand {
+        color: #622021 !important;
+        font-weight: 600;
+    }
+    
+        .menu-card {
+            background: #ffffff; border: none; border-radius: 20px; overflow: hidden;
+            box-shadow: 0 10px 20px rgba(74, 54, 39, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer;
+        }
+        .menu-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(74, 54, 39, 0.12);
+        }
+        .card-img-container { height: 250px; overflow: hidden; }
+        .card-img-container img {
+            width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;
+        }
+        .menu-card:hover .card-img-container img { transform: scale(1.06); }
+        .cake-title { font-size: 1.25rem; font-weight: 700; color: #4a3627; }
+        .cake-price { font-size: 1.15rem; font-weight: 600; color: #b08068; }
+        .card-badge-bestseller { background-color: #622021 !important; color: #ffffff; }
+        .modal-content { border-radius: 25px; border: none; background-color: #FFFDF9; }
+        .modal-title-font { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .btn-custom-brown {
+            background-color: #4a3627; color: #ffffff; border-radius: 50px;
+            padding: 10px 25px; font-weight: 600; border: none; transition: all 0.3s ease;
+        }
+        .btn-custom-brown:hover { background-color: #6e5848; transform: translateY(-1px); }
+        .btn-outline-brown {
+            border: 2px solid #4a3627; color: #4a3627; border-radius: 50px;
+            padding: 8px 22px; font-weight: 600; background: transparent; transition: all 0.3s ease;
+        }
+        .btn-outline-brown:hover { background-color: #4a3627; color: white; }
+        @media screen and (max-width: 768px) {
+  .navbar-collapse {
+        background-color: rgba(255, 255, 255, 0.9); /* ဖုန်းပေါ်မှာ စာဖတ်ရရှင်းအောင် background နည်းနည်းထည့်ထားပါတယ် */
+        border-radius: 15px;
+        padding: 15px;
+        margin-top: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    .navbar-nav .nav-link {
+        justify-content: center !important;
+        padding: 8px 0;
+    }
+
+  /* 768px အောက်မှာ Menu Link တွေကို ဘေးတိုက်ကနေ ဒေါင်လိုက် (Vertical) ပုံစံ ပြောင်းမယ် */
+  .menu-links {
+    display: none; /* အစပိုင်းမှာ ဖျောက်ထားပြီး Hamburger Button နှိပ်မှ ပြချင်ရင် သုံးပါ */
+    flex-direction: column;
+    width: 100%;
+    background-color: #ffffff; /* ကိုယ်ကြိုက်တဲ့ background ပြောင်းပါ */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Menu Item တစ်ခုချင်းစီကို Full Width ပေးပြီး စာလုံးတွေကို အလယ်ပို့မယ် */
+  .menu-item {
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0; /* တစ်ကြောင်းချင်းစီ ခြားပေးဖို့ */
+  }
+
+  /* Hamburger Menu Icon ရှိရင် 768px အောက်ရောက်မှ ပေါ်လာအောင် လုပ်မယ် */
+  .hamburger-icon {
+    display: block;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+  }
+  
+  /* Active ဖြစ်တဲ့အချိန် (JavaScript နဲ့ class လှမ်းထည့်တဲ့အခါ) menu ပြန်ပေါ်လာဖို့ */
+  .menu-links.active {
+    display: flex;
+  }
+  
+}

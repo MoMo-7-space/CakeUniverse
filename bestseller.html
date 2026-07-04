@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CakeUniverse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="bestseller.css">
+</head>
+<body>
+    <div class="bg-blob-1"></div>
+    <div class="bg-blob-2"></div>
+   <nav class="navbar navbar-expand-md custom-navbar">
+  <div class="container-fluid">
+    <!-- ဆိုင် Logo နှင့် နာမည် -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="photo/Red Pink Playful Cake Slice Logo.png" alt="Logo" width="35" height="35" style="border-radius: 50%;">
+      <strong>CakeUniverse</strong>
+    </a>
+
+    <!-- 🌟 ညာဘက်ဘေးက သုံးချောင်းလိုင်း (Hamburger Button) -->
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu Links များ -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-md-center gap-2 mt-3 mt-md-0">
+        <li class="nav-item">
+          <a class="nav-link active d-inline-flex align-items-center gap-1" href="index.html">
+            <i class="bi bi-house-door" style="font-size: 1.1rem;"></i> Home
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link d-inline-flex align-items-center gap-1" href="menu.html">
+            <i class="bi bi-menu-up" style="font-size: 1.1rem;"></i> Menu
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link d-inline-flex align-items-center gap-1" href="bestseller.html">
+            <i class="bi bi-cake" style="font-size: 1.1rem;"></i> Best Seller
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link d-inline-flex align-items-center gap-1" href="about.html">
+            <i class="bi bi-file-earmark-person" style="font-size: 1.1rem;"></i> About Us
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <div class="container" style="margin-top: 130px; margin-bottom: 50px;">
+        <div class="text-center">
+            
+            <h2 class="fw-bold mb-2" style="color: #4a3627; font-family: 'Playfair Display', serif; font-size: 2.8rem;">Our Best Sellers</h2>
+            <span class="badge rounded-pill px-3 py-2 mb-2 card-badge-bestseller"><i class="bi bi-fire me-1"></i> MOST ORDERED</span>
+        </div>
+    </div>
+
+    <div class="container mb-5">
+        <div class="row justify-content-center">
+            
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card menu-card position-relative" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                     data-title="Elegant Ribbon Cascade Cake" 
+                     data-price="85,000 MMK" 
+                     data-img="photo/c1.jpg" 
+                     data-desc="Beautifully adorned with flowing satin ribbons and delicate piped details.">
+                    <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-warning text-dark fw-bold px-3 py-2 shadow-sm" style="z-index: 10;">
+                        <i class="bi bi-trophy-fill me-1"></i> No.1 Best Seller
+                    </span>
+                    <div class="card-img-container"><img src="photo/c1.jpg" alt="Strawberry Bento Cake"></div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="cake-title mb-1">Elegant Ribbon Cascade Cake</h5>
+                        <div class="mb-2" style="color: #ffc107; font-size: 0.9rem;">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            <span class="text-muted small ms-1">(120+ reviews)</span>
+                        </div>
+                        <p class="cake-price mb-0">85,000 MMK</p>
+                        <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card menu-card position-relative" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                     data-title="Minimalist Message Bento" 
+                     data-price="25,000 MMK" 
+                     data-img="photo/b19.jpg" 
+                     data-desc="Classic Korean-style bento with a neat pastel base and elegant hand-written custom text.">
+                    <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-warning text-dark fw-bold px-3 py-2 shadow-sm" style="z-index: 10;">
+                        <i class="bi bi-trophy-fill me-1"></i> No.2 Best Seller
+                    </span>
+                    <div class="card-img-container"><img src="photo/b19.jpg" alt="Minimalist Heart Cake"></div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="cake-title mb-1">Minimalist Message Bento</h5>
+                        <div class="mb-2" style="color: #ffc107; font-size: 0.9rem;">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            <span class="text-muted small ms-1">(110+ reviews)</span>
+                        </div>
+                        <p class="cake-price mb-0">25,000 MMK</p>
+                        <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card menu-card position-relative" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                     data-title="Royal Golden Tiara Cake" 
+                     data-price="80,000 MMK" 
+                     data-img="photo/c19.jpg" 
+                     data-desc="Fit for royalty! Topped with a stunning, intricate golden princess tiara and bordered with gleaming sugar pearls.">
+                    <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-warning text-dark fw-bold px-3 py-2 shadow-sm" style="z-index: 10;">
+                        <i class="bi bi-trophy-fill me-1"></i> No.3 Best Seller
+                    </span>
+                    <div class="card-img-container"><img src="photo/c19.jpg" alt="Daisy Garden Cake"></div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="cake-title mb-1">Royal Golden Tiara Cake</h5>
+                        <div class="mb-2" style="color: #ffc107; font-size: 0.9rem;">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            <span class="text-muted small ms-1">(98+ reviews)</span>
+                        </div>
+                        <p class="cake-price mb-0">80,000 MMK</p>
+                        <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card menu-card position-relative" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                     data-title="Confetti Party Slice" 
+                     data-price="18,000 MMK" 
+                     data-img="photo/d6.jpg" 
+                     data-desc="A festive slice bursting with colorful sprinkles and a playful, celebratory atmosphere.">
+                    <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-danger text-white fw-bold px-3 py-2 shadow-sm" style="z-index: 10;">
+                        <i class="bi bi-graph-up-arrow me-1"></i> Trending
+                    </span>
+                    <div class="card-img-container"><img src="photo/d6.jpg" alt="Chocolate Fudge Cake"></div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="cake-title mb-1">Confetti Party Slice</h5>
+                        <div class="mb-2" style="color: #ffc107; font-size: 0.9rem;">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            <span class="text-muted small ms-1">(95 reviews)</span>
+                        </div>
+                        <p class="cake-price mb-0">18,000 MMK</p>
+                        <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card menu-card position-relative" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" 
+                     data-title="Glow Glitter Cupcake" 
+                     data-price="25,000 MMK" 
+                     data-img="photo/d16.jpg" 
+                     data-desc="Coated in dazzling edible glitter that shimmers beautifully under any party light.">
+                    <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-danger text-white fw-bold px-3 py-2 shadow-sm" style="z-index: 10;">
+                        <i class="bi bi-graph-up-arrow me-1"></i> Trending
+                    </span>
+                    <div class="card-img-container"><img src="photo/d16.jpg" alt="Premium Oreo Chocolate Cake"></div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="cake-title mb-1">Glow Glitter Cupcake</h5>
+                        <div class="mb-2" style="color: #ffc107; font-size: 0.9rem;">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            <span class="text-muted small ms-1">(84 reviews)</span>
+                        </div>
+                        <p class="cake-price mb-0">25,000 MMK</p>
+                        <small class="text-muted d-block mt-2"><i class="bi bi-search me-1"></i> Click to view details</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container my-5 py-5 shadow-sm" style="background-color: rgba(252, 238, 191, 0.4); border-radius: 30px; backdrop-filter: blur(5px);">
+        <h4 class="text-center fw-bold mb-4" style="color: #4a3627; font-family: 'Playfair Display', serif;"><i class="bi bi-chat-quote me-2"></i>What Our Cake Lovers Say</h4>
+        <div class="row justify-content-center px-3">
+            <div class="col-md-5 mb-3">
+                <div class="card p-4 border-0 shadow-sm rounded-4 h-100" style="background-color: #fffdfa;">
+                    <p class="text-muted fst-italic">"The Strawberry Bento cake is absolutely delicious and not too sweet! The design is super cute, just like the ones on Pinterest!"</p>
+                    <div class="fw-bold small text-end" style="color: #b08068;">- Thiri</div>
+                </div>
+            </div>
+            <div class="col-md-5 mb-3">
+                <div class="card p-4 border-0 shadow-sm rounded-4 h-100" style="background-color: #fffdfa;">
+                    <p class="text-muted fst-italic">"Ordered it for a birthday party; the custom lettering and piping details are so delicate. The chocolate flavor is truly premium!"</p>
+                    <div class="fw-bold small text-end" style="color: #b08068;">- Khin Zaw</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="cakeDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold modal-title-font"><i class="bi bi-info-circle me-2"></i>Cake Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center p-4">
+                    <img id="modalCakeImg" src="" class="img-fluid rounded-4 mb-3" style="max-height: 200px; width: 100%; object-fit: cover;" alt="">
+                    <h4 id="modalCakeTitle" class="fw-bold mb-2 modal-title-font"></h4>
+                    <p id="modalCakeDesc" class="text-muted"></p>
+                    <h5 class="fw-bold" style="color: #6e5848;">Custom sizes available!</h5>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn btn-outline-brown" data-bs-dismiss="modal">Close</button>
+                    <button type="button" id="modalOrderBtn" class="btn btn-custom-brown" data-bs-toggle="modal" data-bs-target="#orderFormModal" data-bs-dismiss="modal"><i class="bi bi-bag-plus me-1"></i> Order Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="orderFormModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold modal-title-font"><i class="bi bi-cart-check-fill me-2"></i>Place Your Order (<span id="formCakeTitleDisplay" class="text-primary"></span>)</h5>
+                    <button type="button" class="btn-close" data-bs-toggle="modal" data-bs-target="#cakeDetailModal" aria-label="Back"></button>
+                </div>
+                <!-- Form Tag မှာ id="cakeOrderForm" ထည့်ပေးရန် -->
+<form id="cakeOrderForm" action="https://formspree.io/f/mpqgpdpg" method="POST">
+                    
+                    <input type="hidden" id="hiddenCakeName" name="Ordered_Cake_Name" value="">
+                    <input type="hidden" id="hiddenCakeImage" name="Cake_Image_Link" value="">
+
+                    <div class="modal-body p-4">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <h6 class="fw-bold mb-3" style="color: #6e5848;"><i class="bi bi-person-fill me-1"></i> Contact Information</h6>
+                                <div class="mb-3">
+                                    <label class="form-label">Name</label>
+                                    <input type="text" name="Customer Name" class="form-control rounded-3" placeholder="Enter your name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Contact Number</label>
+                                    <input type="tel" name="Phone Number" class="form-control rounded-3" placeholder="09xxxxxxxxx" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Delivery Address</label>
+                                    <textarea name="Address" class="form-control rounded-3" rows="4" placeholder="Street, Township, City" required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <h6 class="fw-bold mb-3" style="color: #6e5848;"><i class="bi bi-cake2-fill me-1"></i> Cake Customization</h6>
+                                <div class="mb-3">
+                                    <label class="form-label">Cake Flavor</label>
+                                    <select name="Cake Flavor" class="form-select rounded-3">
+                                        <option>Vanilla Strawberry</option>
+                                        <option>Chocolate Fudge</option>
+                                        <option>Red Velvet</option>
+                                        <option>Matcha Tiramisu</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">Cake Size</label>
+                                    <select name="Cake Size" class="form-select rounded-3">
+                                        <option>Mini Bento - 4 inches (1-2 persons)</option>
+                                        <option>Small - 6 inches (2-4 persons)</option>
+                                        <option>Medium - 8 inches (4-6 persons)</option>
+                                        <option>Large - 10 inches (6-10 persons)</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Text on Cake</label>
+                                    <input type="text" name="Text on Cake" class="form-control rounded-3" placeholder="e.g., Happy Birthday!">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Delivery Date & Time</label>
+                                    <input type="datetime-local" name="Delivery Date Time" class="form-control rounded-3" required>
+                                </div>
+                            </div>
+
+                            <div class="col-12 mt-2">
+                                <div class="mb-3">
+                                    <label class="form-label">Special Notes / Remarks</label>
+                                    <textarea name="Special Notes" class="form-control rounded-3" rows="2" placeholder="Write any special requests here..."></textarea>
+                                </div>
+                            </div>
+
+                            <div class="col-12 mt-2">
+                                <div class="card p-3 border-0 rounded-3" style="background-color: #fdf8f5; border: 1px dashed #b08068 !important;">
+                                    <h6 class="fw-bold mb-2" style="color: #6e5848;"><i class="bi bi-wallet2 me-1"></i> Payment Method</h6>
+                                    <p class="text-muted small mb-3">You can use this K-Pay Numbers!</p>
+                                    
+                                    <div class="row align-items-center mb-3">
+                                        <div class="col-sm-7">
+                                            <div class="mb-2"><strong>KPay:</strong> 09-12345-6789 (Mo Mo)</div>
+                                            
+                                        </div>
+                                        <div class="col-sm-5 text-center mt-2 mt-sm-0">
+                                            <img src="photo/photo_6217328807711018991_y.jpg" alt="KPay QR" class="img-fluid rounded-2" style="max-height: 85px; border: 1px solid #ddd;">
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-md-6 mb-2">
+                                            <label class="form-label small text-muted">Paid Account Name</label>
+                                            <input type="text" name="Payment_Account_Name" class="form-control form-control-sm rounded-3" placeholder="eg - Mo Mo">
+                                        </div>
+                                        <div class="col-md-6 mb-2">
+                                            <label class="form-label small text-muted">Last 6 Digits</label>
+                                            <input type="text" name="Payment_Last_6_Digits" class="form-control form-control-sm rounded-3" placeholder="eg - 123456">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-brown" data-bs-toggle="modal" data-bs-target="#cakeDetailModal">Back</button>
+                        <button type="submit" class="btn btn-custom-brown"><i class="bi bi-check-circle-fill me-1"></i> Confirm Order</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>     
+    <!-- 🎉 အော်ဒါမှာယူမှု အောင်မြင်ကြောင်း ပြသမည့် ပေါ့အပ် (SUCCESS MODAL) -->
+<div class="modal fade" id="successOrderModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center p-4" style="border-radius: 25px; background-color: #FFFDF9;">
+            <div class="modal-body">
+                <!-- အောင်မြင်မှု အိုင်ကွန်လှလှလေး -->
+                <div class="mb-3">
+                    <i class="bi bi-check-circle-fill" style="font-size: 4rem; color: #b08068;"></i>
+                </div>
+                <h3 class="fw-bold modal-title-font mb-2" style="color: #4a3627;">Thank You!</h3>
+                <p class="text-muted">SUCCESS!</p>
+                
+                <button type="button" class="btn btn-custom-brown mt-3 w-100" data-bs-dismiss="modal">Ok!</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <!-- 6. 🌟 FOOTER SECTION (Bestseller စတိုင်ဖြင့် အစားထိုးညှိနှိုင်းထားသည်) -->
+    <footer class="mt-auto py-4 shadow-sm" style="background-color: #e1caa5; border-top: 1px solid #e8ded4; margin-top: 50px !important;">
+        <div class="container text-center">
+            <div class="row align-items-center g-3">
+                
+                <!-- ဘယ်ဘက်ခြမ်း - ဆိုင်အမည်နှင့် ဆောင်ပုဒ် -->
+                <div class="col-md-4 text-md-start text-center">
+                    <span class="fw-bold fs-5 font-playfair" style="color: #4a3627;">CakeUniverse</span>
+                    <p class="text-muted small mb-0">Baked fresh with love and passion.</p>
+                </div>
+                
+                <!-- အလယ်ပိုင်း - Quick Links များ -->
+                <div class="col-md-4 text-center">
+                    <div class="d-flex justify-content-center gap-3 small fw-bold">
+                        <a href="index.html" class="text-decoration-none text-muted">Home</a>
+                        <a href="menu.html" class="text-decoration-none text-muted">Menu</a>
+                        <a href="bestseller.html" class="text-decoration-none text-muted">Best Seller</a>
+                    </div>
+                </div>
+                
+                <!-- ညာဘက်ခြမ်း - Social Media Icons များ -->
+                <div class="col-md-4 text-md-end text-center">
+                    <div class="d-flex justify-content-md-end justify-content-center gap-3">
+                        <a href="https://www.facebook.com/share/14jvNbYKBcY/" class="footer-icon" target="_blank"><i class="bi bi-facebook" style="color: #4a3627;"></i></a>
+                        <a href="#" class="footer-icon" target="_blank"><i class="bi bi-instagram" style="color: #4a3627;"></i></a>
+                        <a href="#" class="footer-icon" target="_blank"><i class="bi bi-messenger" style="color: #4a3627;"></i></a>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <hr class="my-3" style="border-top: 1px solid #f2e6d6;">
+            
+            <div class="row">
+                <div class="col-12 text-center">
+                    <!-- 📨 Developer ထံ ဆက်သွယ်နိုင်မည့် လင့်ခ်အမှန်များ -->
+                    <div class="contact-info mb-2 small">
+                        <a href="mailto:chimo752005@gmail.com" class="text-decoration-none text-muted me-3" title="Email ">
+                            <i class="bi bi-envelope-at-fill" style="color: #b08068;"></i> chimo752005@gmail.com
+                        </a>
+                        <a href="https://t.me/M_space7" class="text-decoration-none text-muted" target="_blank" title="Telegram">
+                            <i class="bi bi-telegram" style="color: #24A1DE;"></i> @M_space7
+                        </a>
+                    </div>
+                    
+                    <p class="text-muted small mb-0">&copy; 2026 CakeUniverse. All Rights Reserved. Created by Moomies.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="bestseller.js"></script>
+</body>
+</html>
